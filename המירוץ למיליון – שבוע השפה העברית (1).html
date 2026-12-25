@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>המירוץ למיליון – שבוע השפה העברית</title>
+<meta name="claude:search" content="משחק מירוץ תחנות בטלפון לשבוע השפה העברית: ניבים ופתגמים, אוצר מילים, יחסי משמעות, רב־משמעות ומילים חדשות. קבוצות עונות על שאלות רב־ברירה, מרכיבות קוד ומחפשות רמזים בבית הספר. נראה כמו חידון טלוויזיה בכחול וזהב.">
+<style>
+:root{--bg:#f6f3ea;--fg:#14183a;--card:#fff;--ac:#14183a;--gold:#b8860b;--bad:#b3261e;--ok:#1b7a3d;--ln:#d8d2bf;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1030;--fg:#f3ecd2;--card:#191d4d;--ac:#f2c14e;--gold:#f2c14e;--bad:#ff8a80;--ok:#7fe0a0;--ln:#343a7a}}
+:root[data-theme="dark"]{--bg:#0d1030;--fg:#f3ecd2;--card:#191d4d;--ac:#f2c14e;--gold:#f2c14e;--bad:#ff8a80;--ok:#7fe0a0;--ln:#343a7a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.5 "Heebo","Assistant","Arial Hebrew",Arial,sans-serif}
+main{max-width:520px;margin:0 auto;padding:16px}
+h1{font-size:26px;margin:8px 0}h2{font-size:21px;margin:6px 0}
+.card{background:var(--card);border:2px solid var(--ln);border-radius:14px;padding:16px;margin:12px 0}
+button,select,input{font:inherit;color:var(--fg);width:100%;padding:13px;margin:5px 0;border-radius:10px;border:2px solid var(--ln);background:var(--card)}
+button{cursor:pointer;text-align:right}
+.go{background:var(--ac);color:var(--bg);border-color:var(--ac);text-align:center;font-weight:700}
+.opt:disabled{opacity:.4;text-decoration:line-through}
+.bar{height:8px;background:var(--ln);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--gold);transition:width 1s linear}
+.big{font-size:84px;font-weight:800;text-align:center;color:var(--gold);line-height:1.1}
+.msg{min-height:26px;color:var(--bad);font-weight:700}.ok{color:var(--ok)}
+small{opacity:.75}
+</style>
+</head>
+<body><main id="app"></main>
+<script>
+const S=[
+["ניבים ופתגמים",[
+'"בכי תמרורים" הוא:|בכי מר וקשה|בכי חרישי וקצר|בכי של שמחה גדולה|בכי בקול רם מול קהל',
+'"הוא הוציא דיבה על חברו". הוא:|הפיץ עליו שמועה מכפישה|סיפר עליו סיפור מצחיק|התנצל בפניו|שיבח אותו בפני אחרים',
+'"דבריו עלו בקנה אחד עם העובדות". דבריו:|התאימו לעובדות|סתרו את העובדות|הגזימו בעובדות|התעלמו מהעובדות',
+'"המוכר הוליך אותנו שולל":|הטעה אותנו|הציע לנו הנחה|הדריך אותנו בדרך|ליווה אותנו הביתה',
+'"הוא אדם שאין תוכו כברו". פירוש הדבר:|מה שהוא מציג כלפי חוץ שונה ממה שהוא באמת|הוא אינו מסתיר דבר ממי שסביבו|הוא מתנהג תמיד באופן עקבי ומהימן|יש לו חיים פנימיים עשירים',
+'"מאיגרא רמה לבירא עמיקתא" מתאר:|ירידה חדה ממצב טוב למצב רע|עלייה מהירה בדרגה|מעבר מהעיר לכפר|חזרה למקום שממנו יצאו',
+'מהו הנוסח התקני של הפתגם "אם בארזים נפלה שלהבת, ..."?|מה יעשו אזובי הקיר|מה יגידו אזובי הקיר|מה יאמרו אזובי הקיר|מה ידעו אזובי הקיר',
+'"יד רוחצת יד" פירושו:|אנשים עוזרים זה לזה ושניהם מרוויחים|צריך לשטוף ידיים לפני האוכל|כל אחד צריך לדאוג רק לעצמו|מי שעוזר לאחרים אינו מקבל תמורה']],
+["אוצר מילים",[
+'המורה ביקשה להוסיף *הנמקה* לכל טענה. הנמקה היא:|הסבר הסיבות לטענה|תיקון שגיאות כתיב|סיכום קצר של הנושא|דוגמה מהחיים',
+'הוועדה גילתה *מחדל* חמור בטיפול בפנייה. מחדל הוא:|הימנעות מפעולה שהייתה צריכה להתבצע|החלטה נועזת|פעולה שבוצעה בטעות|הישג יוצא דופן',
+'ציפור *נדירה* היא ציפור:|שאינה מצויה בדרך כלל|שמצויה בכל מקום|שצבעיה בוהקים|שנודדת למרחקים',
+'הוא התחזה בשם *בדוי*. שם בדוי הוא:|שם מומצא שאינו אמיתי|שם משפחה נפוץ|שם מקצועי|שם באותיות לועזיות',
+'כוחות הביטחון *סיכלו* את ההתקפה. הם:|מנעו את הצלחתה|תכננו אותה מראש|דיווחו עליה לעיתונות|הקדימו אותה בכמה שעות',
+'החוקר *הפריך* את ההשערה. הוא:|הוכיח שהיא אינה נכונה|ניסח אותה מחדש|אישר אותה בניסוי|פרסם אותה ברבים',
+'התלמיד *התריס* כלפי המורה. הוא:|ענה לה בעזות ובהתנגדות|התנצל בפניה|הקשיב לה בקשב|שאל אותה שאלה בנימוס',
+'הנאום היה *נדוש*. הנאום היה:|חוזר ושחוק וחסר חידוש|מסובך להבנה|ארוך מדי|מלא בנתונים',
+'כפר *נידח* הוא כפר:|רחוק ומבודד|גדול ועמוס|ישן ומוזנח|קרוב לעיר הגדולה',
+'נוצר *פער תהומי* בין שתי הדעות. פער תהומי הוא פער:|עמוק מאוד|קטן וזמני|שנסגר במהירות|שאין לו הסבר']],
+["יחסי משמעות",[
+'איזה זוג מילים הוא זוג ניגודים?|שכיח – נדיר|מגבלה – אילוץ|עילה – סיבה|מאפיין – תכונה',
+'מה היחס בין "בפומבי" ל"בפרהסיה"?|נרדפות|ניגודיות|היכללות|אין קשר',
+'איזו מילה היא ניגוד של "גלוי"?|סמוי|ברור|בפרהסיה|חשוף',
+'איזו מילה נרדפת ל"נחוש"?|החלטי|מהסס|מבולבל|סקרן',
+'איזו מילה מנוגדת במשמעותה לשלוש המילים האחרות?|תמיכה|מחאה|התנגדות|מרד',
+'איזו מילה היא ניגוד של "האטה"?|האצה|הצדקה|הנחה|התחבטות',
+'מה היחס בין "חיוני" ל"נחוץ"?|נרדפות|ניגודיות|היכללות|אין קשר']],
+["רב־משמעות",[
+'באיזה משפט *שיעור* פירושו *אחוז או מידה*?|שיעור הילודה במדינה עלה|יש לנו שיעור לשון בשעה שלוש|המורה העבירה שיעור מרתק|סיימנו את השיעור מוקדם',
+'באיזה משפט *חד* פירושו *ברור*?|ההבחנה בין שתי הדעות הייתה חדה|המספריים חדים מאוד|הטעם חד מדי בעיניי|הוא פנה פנייה חדה שמאלה',
+'באיזה משפט *תפיסה* פירושה *השקפה*?|תפיסת העולם שלו השתנתה עם השנים|המשטרה ביצעה תפיסה של סחורה|לילד תפיסה מהירה והוא מבין הכול|תפיסת הכדור הייתה מושלמת',
+'באיזה משפט *מקור* פירושו "מקום שממנו נלקח מידע"?|החוקר ציין את המקור לדבריו|הציפור פתחה את מקורה|"לכתוב" הוא פועל בצורת מקור|הרחצה במקור המים הייתה נעימה',
+'באיזה משפט *גישה* פירושה *אופן התייחסות*?|לשני המורים גישה שונה לחינוך|יש גישה לכיסא גלגלים בכניסה|נתנו לו גישה לקבצים|חסמו את הגישה לגשר',
+'"ספק אם יגיעו". *ספק* כאן פירושו:|אי־ודאות|מי שמספק סחורה|הבטחה|שאלה',
+'"דופן הסיר התחממה". *דופן* כאן פירושה:|הצד של הסיר|תחתית הסיר|מכסה הסיר|ידית הסיר',
+'באיזה משפט *תמורה* פירושה *שינוי*?|חלו תמורות עמוקות בחברה|קיבלתי תמורה הוגנת על העבודה|הוא עבד בתמורה לדיור|המוכר דרש תמורה גבוהה',
+'באיזה משפט *עמדה* פירושה *דעה*?|הוא הציג עמדה בנושא|החייל שמר על עמדתו|הנהג עצר בעמדת התדלוק|העמדה במשטרה הייתה ריקה']],
+["מילים חדשות מהאקדמיה",[
+'המילה "הֶסְכֵּת" היא החלופה העברית ל:|פודקאסט|פלייליסט|סרטון קצר|הקלטת מסך',
+'המילה "סוּגָה" משמעותה:|ז\'אנר|ערוץ שידור|סדרה בהמשכים|כתבה עיתונאית',
+'המילה "עַגָּה" היא המונח העברי ל:|סלנג|סיסמה|טעות כתיב|מבטא',
+'המילה "יִשּׂוּמוֹן" משמעותה:|אפליקציה|קובץ מצורף|אתר אינטרנט|סיסמת כניסה',
+'המילה "תַּסְכִּית" מתארת:|דרמה או מחזה המשודר ברדיו|תקציר של סרט|כתוביות על המסך|רשימת השמעה',
+'המילה "מִדְרוּג" היא החלופה העברית ל:|רייטינג|פרסומת|סקר דעת קהל|ביקורת סרטים',
+'המילה "סַמְלִיל" היא החלופה העברית ל:|לוגו|אימוג\'י|האשטאג|קישור (לינק)',
+'מהי המילה העברית ל"טריילר" של סרט או סדרה?|קדימון|תקציר|סצנה|המשכון',
+'מהי החלופה העברית שקבעה האקדמיה ל"אימוג\'י"?|סמלון|ציורון|תמונית|דמותון',
+'המילה "מִרְשֶׁתֶת" היא החלופה העברית ל:|אינטרנט|רשת דיג|מפת דרכים|מערכת הפעלה']]];
+// מיקום וקוד פתיחה לכל תחנה (הקוד תלוי על דף במיקום)
+const L=[
+["האודיטוריום","כאן מתאספים כולם לטקסים ולהצגות. הכיסאות עומדים בשורות, והבמה מחכה למי שיעלה עליה.",3158],
+["קפיטריה","כאן ממלאים את הבטן בהפסקה הגדולה. חפשו ליד הקופה.",7421],
+["הספרייה","מקום שבו מדפדפים בשקט, ואלפי סיפורים מחכים על המדפים.",9063],
+["עזרא השומר","הוא שומר על השער ויודע מי נכנס ומי יוצא מבית הספר. מצאו אותו ושאלו על הקוד.",2875],
+["חדר המורים","כאן המורים שותים קפה בהפסקה ומחכים לצלצול. דפקו בדלת לפני שנכנסים, והקוד תלוי ליד הכניסה.",6340]];
+const F=["המזכירות","כאן מקבלים אישורים ותעודות, והטלפון לא מפסיק לצלצל. הקוד האחרון נמצא שם, והקבוצה הראשונה שמגיעה מנצחת.",1849];
+const QT=30,LIM=360,PEN=60,WAIT=10;
+const $=document.getElementById("app");
+let G;try{G=JSON.parse(localStorage.getItem("mk"))||{}}catch(e){G={}}
+const sv=()=>{try{localStorage.setItem("mk",JSON.stringify(G))}catch(e){}};
+const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const dg=(t,s,m)=>{for(let k=0;;k++){let x=(t*7919+s*104729+k*15485863)%2147483646+1;const r=()=>(x=x*16807%2147483647)/2147483647;const a=[1,2,3,4,5,6,7,8,9];for(let i=8;i>0;i--){const j=r()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}if(a.slice(0,6).every((v,i)=>v!==i+1))return a[m-1]}};
+const fm=s=>s.replace(/\*(.+?)\*/g,"<b>$1</b>");
+const pad=n=>String(n).padStart(2,"0");
+let tm;
+function login(){clearInterval(tm);
+const o=(a,b,f)=>Array.from({length:b-a+1},(_,i)=>`<option>${a+i}</option>`).join("");
+$.innerHTML=`<h1>המירוץ למיליון</h1><p>שבוע השפה העברית. כל תלמיד/ה עונה על כל השאלות בכל תחנה במכשיר שלו.</p><div class="card">מספר הקבוצה<select id="t">${o(1,6)}</select>מספר החבר/ה בקבוצה<select id="m">${o(1,6)}</select>כמה חברים יש בקבוצה?<select id="n">${o(2,6)}</select><button class="go" id="b">מתחילים</button></div><button id="ad">כניסת מורה</button>`;
+document.getElementById("ad").onclick=admin;document.getElementById("b").onclick=()=>{const t=+t_.value,m=+m_.value,n=+n_.value;if(m>n)return alert("מספר החבר/ה גדול ממספר החברים בקבוצה");const s0=(t-1)%S.length;G={t,m,n,ord:S.map((_,i)=>(s0+i)%S.length),i:0,ph:"q"};sv();route()};}
+const t_=new Proxy({},{get:(_,k)=>document.getElementById("t")[k]}),m_=new Proxy({},{get:(_,k)=>document.getElementById("m")[k]}),n_=new Proxy({},{get:(_,k)=>document.getElementById("n")[k]});
+function admin(){clearInterval(tm);$.innerHTML=`<h1>כניסת מורה</h1><div class="card"><input id="pw" type="password" inputmode="numeric" placeholder="סיסמה"><button class="go" id="ok">כניסה</button><div class="msg" id="er"></div><button id="bk">חזרה</button></div>`;document.getElementById("bk").onclick=login;document.getElementById("ok").onclick=()=>{if(document.getElementById("pw").value==="7788")panel();else document.getElementById("er").textContent="סיסמה שגויה"}}
+function panel(){clearInterval(tm);$.innerHTML=`<h1>תפריט מורה</h1><div class="card">${S.map((x,i)=>`<button class="go" data-s="${i}">${i+1}. ${x[0]}</button>`).join("")}</div><div class="card"><b>קודי מיקומים</b>${L.map((x,i)=>`<p>${x[0]}: ${x[2]} (פותח את תחנה ${i+1})</p>`).join("")}<p>${F[0]}: ${F[2]} (קוד סיום)</p></div><button id="bk">יציאה</button>`;$.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{G={t:1,m:1,n:2,ord:[+b.dataset.s],i:0,ph:"q",adm:1};play()});document.getElementById("bk").onclick=()=>{G={};sv();login()}}
+function route(){clearInterval(tm);if(!G.t)return login();if(G.ph==="q")return play();if(G.ph==="num")return num();if(G.ph==="clue")return clue();fin()}
+function head(){return `<small>קבוצה ${G.t} · חבר/ה ${G.m} · תחנה ${G.i+1} מתוך ${S.length}</small>`}
+function play(){const s=G.ord[G.i];let q=sh(S[s][1]).map(x=>{const p=x.split("|");return{q:p[0],o:sh(p.slice(1).map((t,i)=>({t,c:!i})))}});const t0=Date.now();let cur,left,dis,msg="",lock=0,busy=0;
+const nx=()=>{if(!q.length)return done();cur=q.shift();left=QT;dis=[];lock=0;draw()};
+const draw=()=>{const w=Math.ceil((lock-Date.now())/1000);$.innerHTML=`${head()}${G.adm?'<button id="ex">חזרה לתפריט מורה</button><button id="sk">דלג על השאלה</button>':""}<h2>${S[s][0]}</h2><div class="card"><div class="bar"><i style="width:${left/QT*100}%"></i></div><p>${fm(cur.q)}</p>${cur.o.map((x,i)=>`<button class="opt" data-i="${i}" ${dis.includes(i)||w>0?"disabled":""}>${x.t}</button>`).join("")}<div class="msg" id="mg">${w>0?"לא נכון. אפשר לנסות שוב בעוד "+w+" שניות":msg}</div></div><small>נותרו ${q.length+1} שאלות · ${left} שניות</small>`;
+$.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{if(busy)return;const i=+b.dataset.i;if(cur.o[i].c){busy=1;b.textContent="✓ "+b.textContent;b.style.borderColor="var(--ok)";b.style.color="var(--ok)";setTimeout(()=>{busy=0;msg="";nx()},700)}else{dis.push(i);lock=Date.now()+WAIT*1000;msg="לא נכון, נסו שוב";draw()}});if(G.adm){document.getElementById("ex").onclick=()=>{clearInterval(tm);panel()};document.getElementById("sk").onclick=()=>{msg="";nx()}}};
+function done(){clearInterval(tm);if(G.adm)return panel();G.late=Date.now()-t0>LIM*1000;G.ph="num";G.rdy=G.late?Date.now()+PEN*1000:0;sv();num()}
+tm=setInterval(()=>{if(busy)return;left--;if(left<=0){q.push(cur);msg="הזמן נגמר. השאלה תחזור בהמשך";nx()}else{draw()}},1000);nx()}
+function num(){clearInterval(tm);const s=G.ord[G.i],d=dg(G.t,s,G.m);
+const draw=()=>{const w=Math.ceil((G.rdy-Date.now())/1000);if(w>0){$.innerHTML=`${head()}<div class="card"><h2>סיימתם את התחנה, אבל לקח יותר מדי זמן</h2><p>המספר שלך יוצג בעוד</p><div class="big">${w}</div></div>`;return}
+clearInterval(tm);$.innerHTML=`${head()}<div class="card"><h2>המספר שלך</h2><div class="big">${d}</div><p>החבר/ה מספר ${G.m} בקבוצה. כל חברי הקבוצה צריכים לסיים את התחנה. אחר כך מקלידים את כל המספרים לפי סדר החברים (1, 2, 3...).</p>${inp("קוד הקבוצה")}</div>`;
+chk(()=>{const c=Array.from({length:G.n},(_,k)=>dg(G.t,s,k+1)).join("");return v()===c},()=>{G.ph="clue";sv();clue()})};
+if(G.rdy>Date.now()){tm=setInterval(draw,500)}draw()}
+const inp=l=>`<input id="cd" inputmode="numeric" placeholder="${l}"><button class="go" id="ck">אישור</button><div class="msg" id="er"></div>`;
+const v=()=>document.getElementById("cd").value.replace(/\D/g,"");
+function chk(test,ok){document.getElementById("ck").onclick=()=>{if(test())ok();else document.getElementById("er").textContent="הקוד לא נכון"}}
+function clue(){const last=G.i>=S.length-1,nx=last?F:L[G.ord[G.i+1]];
+$.innerHTML=`${head()}<div class="card"><h2>רמז למיקום הבא</h2><p>${nx[1]}</p><p>במיקום תמצאו קוד ${last?"סיום":"פתיחה לתחנה הבאה"}. הקלידו אותו כאן:</p>${inp("קוד מהמיקום")}</div>`;
+chk(()=>+v()===nx[2],()=>{if(last){G.ph="fin";G.at=Date.now()}else{G.i++;G.ph="q"}sv();route()})}
+function fin(){const d=new Date(G.at||Date.now());$.innerHTML=`<div class="card"><h1>סיימתם את המירוץ!</h1><p>הציגו את המסך הזה למורה. שעת הסיום:</p><div class="big">${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}</div></div>`}
+route();
+</script>
+</body>
+</html>
